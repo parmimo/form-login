@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form-LOGIN</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <form action="#" method="post">
+        <div class="message" id="message"></div>
+        <label for="username"> نام کاربری</label>
+        <input type="text" name="username" id="username">
+        <label for="password"> رمز عبور</label>
+        <input type="password" name="password" id="password">
+        <label for="captcha">رمز امنیتی</label>
+        <div class="captchacontainer">
+            <div class="captcha" id="captchatext"></div>
+            <button class="reset" id="rest">تغییر رمز  امنیتی</button>
+        </div>
+        <input type="text" name="captcha" id="captcha" maxlength="4">
+        <input type="submit" value="ورود" id="login">
+    </form>
+   
+    <script src="./js/main.js"></script>
+</body>
+</html>
